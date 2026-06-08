@@ -1,0 +1,688 @@
+.a2,.a3,.a4,.a5,.a6,.a7,.a8,.f6{
+    color: black;
+    text-decoration: none;
+}
+.a3:hover{
+    color: gold;
+}
+.a2:hover{
+    color: gold;
+}
+.a4:hover{
+    color: gold;
+}
+.a5:hover{
+    color: gold;
+}
+ul{
+    font-size: 20px;
+}
+.a6:hover{
+    color: gold;
+}
+.a7:hover{
+    color: gold;
+}
+.a{
+    background-color: rgb(11, 11, 44);
+    position: sticky;
+    top:0px;
+    z-index: 1;
+}
+.a1,.a2,.a3,.a4,.a5,.a6,.a7,.a8{
+    display: inline-block;
+}
+.a1{
+    color: white;
+    font-size: 30px;
+    margin-left: 30px;
+    margin-right: 60px;
+}
+.a2,.a3,.a4,.a5,.a6,.a7,.a8{
+    color: white;
+    margin-left: 20px;
+    font-size: 20px;
+}
+.a8{
+    background-color: gold;
+    text-align: center;
+    height: 30px;
+    margin-left: 80px;
+    color: black;
+    width: 150px;
+    padding-top: 10px;
+    border-radius: 5px;
+}
+.b{
+    background-image: url('mountain.jpg');
+    height: 350px;
+    background-size: cover;
+    vertical-align: top;
+    padding-top: 30px;
+}
+.b1{
+    color: white;
+    text-align: center;
+    font-size: 60px;
+}
+.b2{
+    color: white;
+    text-align: center;
+    font-size: 25px;
+}
+.c{
+    background-color: rgb(239, 235, 235);
+    padding-bottom: 80px;
+    padding-top: 50px;
+}
+.c1{
+    color: darkblue;
+    text-align: center;
+    font-weight: bolder;
+}
+.c2{
+    text-align: center;
+    color: gray;
+}
+.c3{
+     background-color: white;
+    margin: 15px;
+    height: 220px;
+    width: 270px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 5px;
+    transition: 1.5s;
+}
+.c4{
+    background-color: gold;
+    height: 50px;
+    width: 70px;
+    border-radius: 35px;
+    font-size: 25px;
+    padding-top: 20px;
+    margin-left: 90px;
+}
+.c5{
+    color: darkblue;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.c7{
+     background-color: white;
+    margin: 15px;
+    height: 220px;
+    width: 270px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 5px;
+    transition: 1.5s;
+}
+.c8{
+    background-color: gold;
+    height: 50px;
+    width: 70px;
+    border-radius: 35px;
+    font-size: 25px;
+    padding-top: 20px;
+    margin-left: 90px;
+}
+.c9{
+    color: darkblue;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.c11{
+     background-color: white;
+    margin: 15px;
+    height: 220px;
+    width: 270px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 5px; 
+    transition: 1.5s;
+}
+.c12{
+    background-color: gold;
+    height: 50px;
+    width: 70px;
+    border-radius: 35px;
+    font-size: 25px;
+    padding-top: 20px;
+    margin-left: 90px;
+}
+.c13{
+    color: darkblue;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.c15{
+     background-color: white;
+    margin: 15px;
+    height: 220px;
+    width: 270px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 5px;
+    transition: 1.5s;
+}
+.c16{
+    background-color: gold;
+    height: 50px;
+    width: 70px;
+    border-radius: 35px;
+    font-size: 25px;
+    padding-top: 20px;
+    margin-left: 90px;
+}
+.c17{
+    color: darkblue;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.c3,.c11,.c7,.c15{
+    display: inline-block;
+}
+.c3:hover{
+    transform: translate(0px,-10px);
+    transition: 1.5s;
+}
+.c7:hover{
+    transform: translate(0px,-10px);
+    transition: 1.5s;
+}
+.c11:hover{
+    transform: translate(0px,-10px);
+    transition: 1.5s;
+}
+.c15:hover{
+    transform: translate(0px,-10px);
+    transition: 1.5s;
+}
+.d{
+    background-color: whitesmoke;
+    padding-bottom: 80px;
+    padding-top: 50px;
+}
+.d1{
+    color: darkblue;
+    text-align: center;
+}
+.d2{
+     background-color: white;
+    margin: 25px;
+    height: 220px;
+    width: 550px;
+    vertical-align: middle;
+    border-radius: 5px;
+}
+li{
+    line-height: 35px;
+}
+.d4{
+     background-color: white;
+    margin: 25px;
+    height: 220px;
+    width: 550px;
+    vertical-align: middle;
+    border-radius: 5px;
+}
+.d2,.d4{
+    display: inline-block;
+    text-align: left;
+}
+.d3,.d5{
+    color: darkblue;
+    margin-left: 20px;
+}
+.e{
+    background-color: rgb(246, 245, 245);
+    padding-bottom: 80px;
+    padding-top: 50px;
+}
+.e2{
+     background-color: white;
+    margin: 25px;
+    height: 1200px;
+    width: 1000px;
+    vertical-align: middle;
+    border-radius: 5px;
+    margin-left: 150px;
+}
+fieldset{
+    width: 900px;
+    border-radius: 5px;
+    line-height: 60px;
+    margin-left: 30px;
+}
+
+.e3{
+    width: 900px;
+    height: 30px;
+}
+.v1{
+        width: 900px;
+}
+.e4{
+    margin-top: -20px;
+    height: 20px;
+}
+.e3::placeholder{
+    height: 60px;
+}
+.e1{
+    color: darkblue;
+    text-align: center;
+}
+.e3{
+    width: 900px;
+}
+.e5{
+    margin-top: -20px;
+    height: 20px;
+}
+.e3::placeholder{
+    height: 0px;
+}
+.e6{
+    margin-top: -20px;
+    height: 20px;
+}
+.e7{
+    margin-top:-20px ;
+    height: 20px;
+}
+.e8{
+    margin-top: -20px;
+    height: 20px;
+}
+.e9{
+    margin-top: -20px;
+    height: 20px;
+}
+.e10{
+    margin-top: -20px;
+    height: 20px;
+}
+.e11{
+    margin-top: -20px;
+    height: 20px;
+}
+.f{
+    background-color: whitesmoke;
+    padding-bottom: 80px;
+    padding-top: 50px;
+}
+.f1{
+    color: darkblue;
+    text-align: center;
+    font-weight: bolder;
+}
+.f2{
+    color: gray;
+    text-align: center;
+}
+.f3{
+     background-color: white;
+    margin: 25px;
+    height: 130px;
+    width: 350px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 5px;
+    transition: 1.5s;
+}
+.f4{
+    color: darkblue;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.f5{
+    text-align: center;
+}
+.f6{
+     background-color: white;
+    margin: 25px;
+    height: 130px;
+    width: 350px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 5px;
+    transition: 1.5s;
+}
+.f7{
+    color: darkblue;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.f8{
+    text-align: center;
+}
+.f9{
+     background-color: white;
+    margin: 25px;
+    height: 130px;
+    width: 350px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 5px;
+    transition: 1.5s;
+}
+.f10{
+    color: darkblue;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.f11{
+    text-align: center;
+}
+.f3,.f6,.f9{
+    display: inline-block;
+}
+.f3:hover{
+    transform: translate(0px,-10px);
+    transition: 1.5s;
+}
+.f6:hover{
+    transform: translate(0px,-10px);
+    transition: 1.5s;
+}
+.f9:hover{
+    transform: translate(0px,-10px);
+    transition: 1.5s;
+}
+button{
+    height: 40px;
+    background-color: gold;
+    width: 200px;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-top: 20px;
+    margin-left: 40px;
+    cursor: pointer;
+}
+.g{
+    background-color: white;
+    padding-bottom: 80px;
+    padding-top: 50px;
+    margin-left: 120px;
+}
+.g1{
+    color: darkblue;
+    text-align: center;
+}
+.g3{
+    border-collapse: collapse;
+    height: 300px;
+    width: 1000px;
+}
+.g2{
+    background-color: rgb(12, 12, 39);
+    color: white;
+    font-size: 20px;
+}
+td{
+    text-align: center;
+    font-size: 17px;
+}
+tr:hover{
+    background-color: antiquewhite;
+}
+th{
+    background-color: rgb(12, 12, 39);
+    color: white;
+}
+.h{
+    background-color: whitesmoke;
+    padding-top:100px;
+}
+.h1{
+    color: darkblue;
+    text-align: center;
+    font-weight: bolder;
+}
+.h3{
+     background-color: white;
+    margin: 25px;
+    height: 130px;
+    width: 350px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 5px;
+    transition: 1.5s;
+}
+.h4{
+    color: darkblue;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.h5{
+    text-align: left;
+    margin-left: 30px;
+}
+.h6{
+     background-color: white;
+    margin: 25px;
+    height: 130px;
+    width: 350px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 5px; 
+    transition: 1.5s;
+}
+.h7{
+    color: darkblue;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.h8{
+    text-align: left;
+    margin-left: 30px;
+}
+.h9{
+     background-color: white;
+    margin: 25px;
+    height: 130px;
+    width: 350px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 5px;
+    transition: 1.5s;
+}
+.h10{
+    color: darkblue;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.h11{
+    text-align: left;
+    margin-left: 30px;
+}
+.h3,.h6,.h9{
+    display: inline-block;
+}
+.h3:hover{
+    transform: translate(0px,-10px);
+    transition: 1.5s;
+}
+.h6:hover{
+    transform: translate(0px,-10px);
+    transition: 1.5s;
+}
+.h9:hover{
+    transform: translate(0px,-10px);
+    transition: 1.5s;
+}
+.i{
+    background-color:rgb(246, 245, 245);
+    padding-top: 150px;
+}
+.i1{
+    color: darkblue;
+    text-align: center;
+    font-weight: bolder;
+}
+.i3{
+     background-color: white;
+    margin: 25px;
+    height: 130px;
+    width: 350px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 5px;
+    transition: 1.5s;
+}
+.i4{
+    color: darkblue;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.i5{
+    text-align: center;
+}
+.i6{
+     background-color: white;
+    margin: 25px;
+    height: 130px;
+    width: 350px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 5px;
+    transition: 1.5s;
+}
+.i7{
+    color: darkblue;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.i8{
+    text-align: center;
+}
+.i9{
+     background-color: white;
+    margin: 25px;
+    height: 130px;
+    width: 350px;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 5px;
+    transition: 1.5s;
+}
+.i10{
+    color: darkblue;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bolder;
+}
+.i11{
+    text-align: center;
+}
+.i3,.i6,.i9{
+    display: inline-block;
+}
+.i3:hover{
+    transform: translate(0px,-10px);
+    transition: 1.5s;
+}
+.i6:hover{
+    transform: translate(0px,-10px);
+    transition: 1.5s;
+}
+.i9:hover{
+    transform: translate(0px,-10px);
+    transition: 1.5s;
+}
+.k{
+    background-color: rgb(24, 24, 54);
+    vertical-align: top;
+}
+.k1{
+    margin-left: 30px;
+    margin-right: 40px;
+}
+.k2{
+    color: gold;
+    font-size: 25px;
+    vertical-align: top;
+}
+.k3{
+    width: 300px;
+    color: white;
+    vertical-align: top;
+}
+.k1,.k4,.k10,.k16{
+    display:inline-block ;
+    margin-left: 30px ;
+    vertical-align: top;
+}
+.k4{
+    margin-right: 70px;
+}
+.k5{
+    color: gold;
+    font-size: 25px;
+    text-align: center;
+}
+.k6,.k7,.k8,.k9{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+}
+ol{
+    list-style-type: none;
+    color: white;
+    font-size: 20px;
+}
+.k6:hover{
+    color: gold;
+}
+.k7:hover{
+    color: gold;
+}
+.k8:hover{
+    color: gold;
+}
+.k9:hover{
+    color: gold;
+}
+.k11{
+    color: gold;
+    font-size: 25px;
+    text-align: center;
+}
+.k10{
+    margin-right: 90px;
+}
+.k12{
+    color: gold;
+    font-size: 25px;
+    text-align: center;
+}
+.k13,.k14,.k15{
+    color: white;
+    padding-left: 80px;
+}
+.k17{
+    margin-top: 40px;
+    border: 1px solid white;
+}
+.k19{
+    text-align: center;
+    color: white;
+    font-size: 15px;
+    vertical-align: top;
+    padding-bottom: 30px;
+}
